@@ -1,6 +1,6 @@
 ## 안녕하세요, Starrone입니다
 
-미래자동차공학을 전공했고, 자율주행과 차량 부품에 관심이 있습니다.
+자동차공학을 전공했고, 자율주행과 자동차에 관심 있습니다.
 자율주행을 만드는 부품과 기술을 쉽게 풀어주는 유튜브 채널 **Starrone**을 운영합니다.
 
 - 유튜브: [@Starrone_automotive](https://www.youtube.com/@Starrone_automotive)
