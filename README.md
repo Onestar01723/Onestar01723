@@ -15,7 +15,9 @@
 
 Python · CARLA · matplotlib · Blender · draw.io
 
-### 주요 저장소
+<!--
+### 주요 저장소 (공개 전환 후 주석 해제)
 
 - [Starrone_automotive](https://github.com/Onestar01723/Starrone_automotive) · 채널 영상별 대본, 그림, 시뮬레이션 코드, 출처
 - [tts-voice-lab](https://github.com/Onestar01723/tts-voice-lab) · 오픈소스 TTS로 내 목소리를 학습시킨 기록
+-->
